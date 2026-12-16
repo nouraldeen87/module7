@@ -8,4 +8,4 @@ else:
     new_list=[]
     for i in range(first_number,last_number+1):
         new_list.append(i)
-        print(new_list)
+    print(new_list)
