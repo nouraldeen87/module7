@@ -5,5 +5,5 @@ if len(sys.argv)==1:
 else:
     word=sys.argv[1:]
     for w in word:
-        if not w.endswith('ism'):
+        if not w.find('ism'):
             print(w+'ism')
