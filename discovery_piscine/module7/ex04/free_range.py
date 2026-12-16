@@ -5,5 +5,7 @@ if len(sys.argv)==1:
 else:
     first_number=int(sys.argv[1])
     last_number=int(sys.argv[2])
+    new_list=[]
     for i in range(first_number,last_number+1):
-        print(i)
+        new_list.append(i)
+        print(new_list)
